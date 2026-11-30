@@ -1,0 +1,286 @@
+{
+ "fps": 30,
+ "duration": 84.54,
+ "ev": {
+  "t1": {
+   "kind": "type",
+   "t": 0.9,
+   "text": "الريفولفر",
+   "cps": 16,
+   "ding": true
+  },
+  "t2": {
+   "kind": "type",
+   "t": 5.2,
+   "text": "سلاح الشرطة",
+   "cps": 16,
+   "ding": true
+  },
+  "t3": {
+   "kind": "type",
+   "t": 9.2,
+   "text": "١٨٥٢",
+   "cps": 16,
+   "ding": true
+  },
+  "t4": {
+   "kind": "type",
+   "t": 15.2,
+   "text": "ستة طلقات",
+   "cps": 16,
+   "ding": true
+  },
+  "t5": {
+   "kind": "type",
+   "t": 19.2,
+   "text": "كاليبر ثمانية و ثلاثين",
+   "cps": 16,
+   "ding": true
+  },
+  "t6": {
+   "kind": "type",
+   "t": 22.9,
+   "text": "موديل عشرة",
+   "cps": 16,
+   "ding": true
+  },
+  "t7": {
+   "kind": "type",
+   "t": 30.6,
+   "text": "بسيط",
+   "cps": 16,
+   "ding": true
+  },
+  "t8": {
+   "kind": "type",
+   "t": 36.9,
+   "text": "ما عادش يكفي",
+   "cps": 16,
+   "ding": true
+  },
+  "r9": {
+   "kind": "roll",
+   "t": 26.0,
+   "t2": 26.8,
+   "from": 1900,
+   "to": 1957
+  },
+  "r10": {
+   "kind": "roll",
+   "t": 39.9,
+   "t2": 40.7,
+   "from": 1900,
+   "to": 1986
+  },
+  "t11": {
+   "kind": "type",
+   "t": 44.5,
+   "text": "سيغما",
+   "cps": 16,
+   "ding": true
+  },
+  "t12": {
+   "kind": "type",
+   "t": 48.0,
+   "text": "غلوك",
+   "cps": 16,
+   "ding": true
+  },
+  "t13": {
+   "kind": "type",
+   "t": 54.8,
+   "text": "إم أند بي",
+   "cps": 16,
+   "ding": true
+  },
+  "t14": {
+   "kind": "type",
+   "t": 58.2,
+   "text": "سبعة عشر طلقة",
+   "cps": 16,
+   "ding": true
+  },
+  "t15": {
+   "kind": "type",
+   "t": 62.2,
+   "text": "شرطة أمريكا",
+   "cps": 16,
+   "ding": true
+  },
+  "r16": {
+   "kind": "roll",
+   "t": 51.5,
+   "t2": 52.3,
+   "from": 1900,
+   "to": 2005
+  },
+  "t17": {
+   "kind": "type",
+   "t": 66.8,
+   "text": "تونس",
+   "cps": 16,
+   "ding": true
+  },
+  "t18": {
+   "kind": "type",
+   "t": 69.55,
+   "text": "الحرس الوطني",
+   "cps": 16,
+   "ding": true
+  },
+  "t19": {
+   "kind": "type",
+   "t": 72.8,
+   "text": "غلوك سبعة عشر",
+   "cps": 16,
+   "ding": true
+  },
+  "t20": {
+   "kind": "type",
+   "t": 75.7,
+   "text": "ثلاث متر",
+   "cps": 16,
+   "ding": true
+  },
+  "t21": {
+   "kind": "type",
+   "t": 79.8,
+   "text": "آخر خطّ",
+   "cps": 16,
+   "ding": true
+  },
+  "mk22": {
+   "kind": "hit",
+   "t": 69.7,
+   "dur": 0.4
+  }
+ },
+ "sfx": [
+  {
+   "t": 0.0,
+   "name": "projector",
+   "gain": -30,
+   "loop": true
+  },
+  {
+   "t": 0.3,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 4.6,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 8.6,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 14.6,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 18.6,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 22.3,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 26.0,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 30.0,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 36.3,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 39.9,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 43.9,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 47.4,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 51.5,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 54.2,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 57.6,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 61.6,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 66.2,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 69.2,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 72.2,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 75.1,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 79.2,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 26.0,
+   "name": "boom",
+   "gain": -19
+  },
+  {
+   "t": 39.9,
+   "name": "boom",
+   "gain": -19
+  },
+  {
+   "t": 51.5,
+   "name": "boom",
+   "gain": -19
+  }
+ ]
+}
